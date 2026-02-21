@@ -1,0 +1,25 @@
+===============================================
+  YE FILES HTDOCS KE notes_portal MEIN DAALO
+===============================================
+
+STEP 1:
+   Is folder ko kholo:  e:\php_project\notes_portal
+
+STEP 2:
+   Andar sab select karo: Ctrl + A
+   (index.php, upload.php, save_notes.php, downloads.php, db.php, database.sql, uploads folder - sab)
+
+STEP 3:
+   Copy karo: Ctrl + C
+
+STEP 4:
+   Ye folder kholo: C:\xampp\htdocs\notes_portal
+
+STEP 5:
+   Paste karo: Ctrl + V
+
+   Jab pucha "Replace/Replace All" to Replace All choose karo.
+
+===============================================
+Ab browser me jao: http://localhost/notes_portal/
+===============================================
